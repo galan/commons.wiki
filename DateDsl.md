@@ -4,26 +4,25 @@ DateDsl provides a fluent interface to create Date objects with ease. It is best
 # Notation
 
 ## Builder methods
-method
-	
-parameter
-	
-description
-from	Date	Creates a builder, so the following methods can be chained to create a date relative to the given date. For predefined dates see below.
-in	int amount, DatetimeUnit unit	Shifts the date amount units to the future.
-before	int amount, DatetimeUnit unit	Shifts the date amount units to the past.
-next	DatetimeUnit unit	Shifts the date one unit to the future and resets all smaller units.
-previous	DatetimeUnit unit	Shifts the date one unit to the past and resets all smaller units.
-next	WeekdayUnit unit	Shifts the date one unit to the future.
-previous	WeekdayUnit unit	Shifts the date one unit to the past.
-at	int hour, int minute, int second	Sets the time to the given amount of hours, minutes and seconds.
-at	String time	Sets the time to the given time in the format HH:mm:ss.
-atMidnight	 	Sets the time to "00:00:00".
-atNoon	 	Sets the time to "12:00:00".
-till	Date	Returns the time in millis till the given second date.
-toDate	 	Returns the date from the builder.
-toString	 	Return a String representation from the builder in the form "yyyy-MM-dd HH:mm:ss".
-toString	String format	Return a String representation from the builder in the given format.
+
+| method | parameter | description |
+|---|---|---|
+|  `from` | Date | Creates a builder, so the following methods can be chained to create a date relative to the given date. For predefined dates see below. |
+| `in` | int amount, DatetimeUnit unit | Shifts the date amount units to the future. |
+| `before` | int amount, DatetimeUnit unit | Shifts the date amount units to the past. |
+| `next` | DatetimeUnit unit | Shifts the date one unit to the future and resets all smaller units. |
+| `previous` | DatetimeUnit unit | Shifts the date one unit to the past and resets all smaller units. |
+| `next` | WeekdayUnit unit | Shifts the date one unit to the future. |
+| `previous` | WeekdayUnit unit | Shifts the date one unit to the past. |
+| `at` | int hour, int minute, int second | Sets the time to the given amount of hours, minutes and seconds. |
+| `at` | String time | Sets the time to the given time in the format HH:mm:ss. |
+| `atMidnight` |  | Sets the time to "00:00:00". |
+| `atNoon` |  | Sets the time to "12:00:00". |
+| `till` | Date | Returns the time in millis till the given second date. |
+| `toDate` |  | Returns the date from the builder. |
+| `toString` |  | Return a String representation from the builder in the form "yyyy-MM-dd HH:mm:ss". |
+| `toString` | String format | Return a String representation from the builder in the given format. |
+| `toIso8601Utc` |  | Returns a String representation from the builder in the form "yyyy-MM-dd'T'HH:mm:ss'Z", set to UTC timezone. |
 
 ## Date creation methods
 * now()
