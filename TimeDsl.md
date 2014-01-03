@@ -17,10 +17,38 @@ TimeDsl helps creating time comparisions with Date or long (timestamp) types. It
 | `isWeekday` | WeekdayUnit | boolean | Checks that the given date equals to a day of the week (monday-sunday). |
 
 # Visualized
-when(ref).isAtLeast(n).before(date)
-when(ref).isAtMost(n).before(date)
-when(ref).isAtLeast(n).after(date)
-when(ref).isAtMost(n).after(date)
+
+`when(ref).isAtLeast(n).before(date)`
+
+              ref                                    date
+    ----------|-----------------|--------------------|-----------------------> time
+                                |<---------n-------->|
+    \\\\\\\\\\\\\\\\\\ true \\\\|//// false //////////////////////////////////
+
+`when(ref).isAtMost(n).before(date)`
+
+                                      ref            date
+    ----------------------------|-----|--------------|-----------------------> time
+                                |<----+------n------>|
+    ///////////////// false ////|\\\\\\\ true \\\\\\\|//// false /////////////
+
+
+`when(ref).isAtLeast(n).after(date)`
+
+                                                     date         ref
+    ----------|-----------------|--------------------|------------|----------> time
+                                |<---------n-------->|
+    ////////////////////////////////////// false ////|\\\\ true \\\\\\\\\\\\\\
+
+
+`when(ref).isAtMost(n).after(date)`
+
+                                date     ref
+    ----------------------------|--------|-----------|-----------------------> time
+                                |<-------+-----n---->|
+    ///////////////// false ////|\\\\\\\ true \\\\\\\|//// false /////////////
+
+
 
 # Examples
 Check that now is between a certain range:
