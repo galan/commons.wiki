@@ -1,5 +1,5 @@
 # Abstract
-DateDsl provides a fluent interface to create Date objects with ease. It is best used with static imports, so you have to make sure that you have the de.galan.commons.time.DateDsl class in eg. your eclipse favorites.
+DateDsl provides a fluent interface to create Date objects with ease. It is best used with static imports and IDE support, so you have to make sure that you have the `de.galan.commons.time.DateDsl` class in eg. for eclipse in your [Java Content Assist Favorites Preferences](http://help.eclipse.org/luna/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fpreferences%2Fjava%2Feditor%2Fref-preferences-content-assist-favorites.htm).
 
 # Notation
 
